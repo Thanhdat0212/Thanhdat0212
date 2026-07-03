@@ -4,7 +4,7 @@
 
 - 🐝 I'm currently building **Bee Academy** — an online course platform for middle school students (Java Spring Boot + React)
 - 🌱 I'm currently learning **Spring Security, JWT authentication, and payment integration (VNPay/MoMo)**
-- 💻 Tech stack: `Java` `Spring Boot` `React` `TypeScript` `Tailwind CSS` `PostgreSQL` `Supabase`
+- 💻 Tech stack: `Java` `Spring Boot`  `Supabase`
 - 📫 How to reach me: **thanhdatvv05@gmail.com**
 - ⚡ Fun fact: I believe clean code is read more often than it is written
 
