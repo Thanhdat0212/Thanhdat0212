@@ -6,7 +6,6 @@
 - 🌱 I'm currently learning **Spring Security, JWT authentication, and payment integration (VNPay/MoMo)**
 - 💻 Tech stack: `Java` `Spring Boot`  `Supabase`
 - 📫 How to reach me: **thanhdatvv05@gmail.com**
-- ⚡ Fun fact: I believe clean code is read more often than it is written
 
 ### 🛠 Languages & Tools
 
