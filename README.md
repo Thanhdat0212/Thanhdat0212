@@ -2,9 +2,7 @@
 
 🎓 Software engineering student passionate about building full-stack web applications.
 
-- 🐝 I'm currently building **Bee Academy** — an online course platform for middle school students (Java Spring Boot + React)
-- 🌱 I'm currently learning **Spring Security, JWT authentication, and payment integration (VNPay/MoMo)**
-- 💻 Tech stack: `Java` `Spring Boot`  `Supabase`
+- 💻 Tech stack: `Java` `Spring Boot`  `C#`  `React`
 - 📫 How to reach me: **thanhdatvv05@gmail.com**
 
 ### 🛠 Languages & Tools
